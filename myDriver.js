@@ -1,0 +1,12 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+var Circle_js_1 = require("./Circle.js");
+var Shape_js_1 = require("./Shape.js");
+var Rectangle_js_1 = require("./Rectangle.js");
+var myCircle = new Circle_js_1.Circle(44, 66, 33);
+console.log(myCircle.getInfo());
+var mySchape = new Shape_js_1.Shape(44, 66);
+console.log(mySchape.getInfo());
+console.log(mySchape.x);
+var myRectangle = new Rectangle_js_1.Rectangular(444, 555, 666, 999);
+console.log(myRectangle.getInfo());
